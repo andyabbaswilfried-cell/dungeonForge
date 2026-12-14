@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#close{
+   border: none;
+   background: none;
+   color:white;
+
+}
+#close:hover{
+    color: #14122e;
+}
+
+#tag{
+    background-color: #14122e;
+    display: inline;
+    padding-inline: 10px;
+    padding-block:5px ;
+    color:white;
+    border-radius: 3px;
+}
